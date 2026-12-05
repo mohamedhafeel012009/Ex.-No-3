@@ -45,10 +45,17 @@
 ###   6.	Close the doors of the 3d printer.
 ###   7.	Open the file from the USB storage and select the Print option.
 
-## Output:
+## Input:
+<img width="1920" height="1080" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/337c66a7-099f-41ea-b604-08aa4633a023" />
 
-### Name:
-### Register Number:
+
+## Output:
+<img width="1920" height="1080" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/ec21174d-1b67-496f-9d04-990e3cea87cc" />
+<img width="1920" height="1080" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/1e973c29-ee8c-4b88-b95e-fe21580ba456" />
+
+
+### Name: MOHAMED HAFEEL J
+### Register Number: 212226240086
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
